@@ -6,7 +6,7 @@ Sonic Hysteria in Angel Island Revisited is a full mod conversion of the Sonic 3
 
 This mod adds custom sprites for the Main cast and some objects and music and elements of the game to fell like Sonic Hysteria with some touch of two of the S3 levels inside Hysteria.
 
-Make a full experiencie similar to the one seen in the official videos ofthe canceled Sonic Hysteria.
+Make a full experiencie similar to the one seen in the official videos of the canceled Sonic Hysteria.
 
 The goal is not to make a 1:1 copy (for the moment) of the Fangame and only Center on the visual aspect with some things that Were never Made.
 
@@ -14,14 +14,15 @@ The mod modify:
 
 -Menus:
 
- Main menu
- Data Select 
- Level Select 
- Competition Menu
+ Main menu,
+ Data Select,
+ Level Select,
+ Competition Menu,
 
 -Characters:
 
  Sonic,
+ ![image alt](https://github.com/Joselo2607/Sonic-Hysteria-in-Angel-Island-Revisited/blob/ed17b89f59a4a867c9eb58f997ead1532b8102ac/Untitled1_20261129213119.png)
  Tails,
  Knuckles,
  Eggman,
