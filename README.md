@@ -11,15 +11,21 @@ The goal is not to make a 1:1 copy (for the moment) of the Fangame and only Cent
 The mod modify:
 
 -Menus:
+
  Main menu
  Data Select 
  Level Select 
  Competition Menu
+
 -Characters:
+
  Sonic,
  Tails,
  Knuckles,
  Eggman,
+
 -General Objects
+
 -Music
+
 -Some new Level desing
