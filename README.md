@@ -1,6 +1,6 @@
 # Sonic Hysteria in Angel Island Revisited
 
-![image alt] (https://github.com/Joselo2607/Sonic-Hysteria-in-Angel-Island-Revisited/blob/52199a7d3359879709d45427c8c14f60b571ba7c/Untitled12_20261126064342.jpg)
+![image alt](https://github.com/Joselo2607/Sonic-Hysteria-in-Angel-Island-Revisited/blob/52199a7d3359879709d45427c8c14f60b571ba7c/Untitled12_20261126064342.jpg)
 
 Sonic Hysteria in Angel Island Revisited is a full mod conversion of the Sonic 3 experiencie with a flare of the canceled Fangame Sonic Hysteria by Team Temporacle.
 
