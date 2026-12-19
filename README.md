@@ -1,6 +1,8 @@
 # Sonic Hysteria in Angel Island Revisited
 
-SHinAIR is a full game conversion mod that does what it says.
+Sonic Hysteria in Angel Island Revisited is a full mod conversion of the Sonic 3 experiencie with a flare of the canceled Fangame Sonic Hysteria by Team Temporacle.
+
+This mod adds custom sprites for the Main cast and some objects and music and elements of the game to fell like Sonic Hysteria with some touch of two of the S3 levels inside Hysteria.
 
 Make a full experiencie similar to the one seen in the official videos ofthe canceled Sonic Hysteria.
 
@@ -8,17 +10,16 @@ The goal is not to make a 1:1 copy (for the moment) of the Fangame and only Cent
 
 The mod modify:
 
--Main menu
-
--Data Select 
-
+-Menus:
+ Main menu
+ Data Select 
+ Level Select 
+ Competition Menu
 -Characters:
-
- -Sonic
- -Tails
- -Knuckles
- -Eggman
-
+ Sonic,
+ Tails,
+ Knuckles,
+ Eggman,
 -General Objects
-
 -Music
+-Some new Level desing
