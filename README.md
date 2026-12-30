@@ -29,7 +29,7 @@ The mod modify:
  Tails
  ![image alt](https://github.com/Joselo2607/Sonic-Hysteria-in-Angel-Island-Revisited/blob/c4a7ab46585b1f8fd1a24751f83cc0fec4999728/Untitled1_20261212004113.png)
  Knuckles
-
+![image alt](https://github.com/Joselo2607/Sonic-Hysteria-in-Angel-Island-Revisited/blob/e4b5bda237e0fb7f6573f7e6c4dea4615f3f8c03/Untitled1_20261223032802.png)
  Eggman
 ![image alt](https://github.com/Joselo2607/Sonic-Hysteria-in-Angel-Island-Revisited/blob/e21b3100837a67e3e0a30b10a2ccfeb6d9dc3c1c/Untitled1_20261221214542.png)
 
