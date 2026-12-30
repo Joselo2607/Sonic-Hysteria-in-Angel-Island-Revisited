@@ -31,6 +31,7 @@ The mod modify:
  Knuckles
 
  Eggman
+![image alt](https://github.com/Joselo2607/Sonic-Hysteria-in-Angel-Island-Revisited/blob/e21b3100837a67e3e0a30b10a2ccfeb6d9dc3c1c/Untitled1_20261221214542.png)
 
 -General Objects
 
